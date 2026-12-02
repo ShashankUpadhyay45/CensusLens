@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime Databases, Uploads & Generated Reports (Confidential / User Data)
+*.db
+*.sqlite
+*.sqlite3
+backend/censuslens.db
+backend/uploads/*
+backend/reports/*
+!backend/uploads/.gitkeep
+!backend/reports/.gitkeep
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# QA Runtime Outputs & OS Files
+docs/playwright_results.json
+.DS_Store
+Thumbs.db
